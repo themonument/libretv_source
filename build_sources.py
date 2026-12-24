@@ -16,9 +16,9 @@ NAS 端无需任何改动 —— 换源、加直播源全在云端完成。
    （实测：面板标"100% 在线"的 19 个源里只有 10 个真能搜）。
 
 成人源处理：
-  【不过滤】—— 全部保留，只按要求打上 isAdult 标记。LibreTV 端开启成人过滤时
-  会自动跳过带标记的源，关掉过滤就能用，两边都灵活。
-  （本仓库默认不过滤成人源；若将来要剔除，设环境变量 FILTER_ADULT=1 即可。）
+  默认【保留】，只按要求打上 isAdult 标记 —— LibreTV 端开启成人过滤时会
+  自动跳过带标记的源，关掉过滤就能用，两边都灵活。
+  若要把产物放进公开仓库，设环境变量 FILTER_ADULT=1 改为直接剔除。
 
 直播源说明：
   原始 iptv-org 源在国内可达（GitHub Pages，实测 0.4~0.7s），但频道有重复、
@@ -48,8 +48,6 @@ WORKERS = int(os.environ.get("PROBE_WORKERS", "16"))
 OUT = os.environ.get("OUT_FILE", "sources.json")
 
 # "1" = 直接剔除成人源；默认 "0" = 保留并打 isAdult 标记
-# 本仓库【不过滤成人源】：默认值为 "0"，且 workflow 里不设 FILTER_ADULT，
-# 因此成人源会全部保留（仅打 isAdult 标记），由 LibreTV 端决定是否过滤。
 FILTER_ADULT = os.environ.get("FILTER_ADULT", "0") == "1"
 
 # ─────────────────── 点播源（Apple CMS 采集站）───────────────────
