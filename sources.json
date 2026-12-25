@@ -1,5 +1,5 @@
 {
-  "name": "LibreTV 自动源列表（2026-12-24 22:24 UTC 实测）",
+  "name": "LibreTV 自动源列表（2026-12-25 22:21 UTC 实测）",
   "version": 3,
   "sources": [
     {
@@ -30,6 +30,16 @@
     {
       "name": "155",
       "url": "https://155api.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "暴风",
+      "url": "https://bfzyapi.com/api.php/provide/vod/",
+      "isAdult": false
+    },
+    {
+      "name": "🎬暴风",
+      "url": "https://bfzy2.tv/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -208,8 +218,8 @@
       "isAdult": false
     },
     {
-      "name": "360",
-      "url": "https://360zy.com/api.php/provide/vod/",
+      "name": "新极品",
+      "url": "https://jipinvip1.com/api.php/provide/vod/",
       "isAdult": false
     },
     {
@@ -220,11 +230,6 @@
     {
       "name": "精品X",
       "url": "https://www.jingpinx.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "爱奇艺",
-      "url": "https://iqiyizyapi.com/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -263,18 +268,13 @@
       "isAdult": false
     },
     {
-      "name": "新极品",
-      "url": "https://jipinvip1.com/api.php/provide/vod/",
-      "isAdult": false
-    },
-    {
-      "name": "暴风",
-      "url": "https://bfzyapi.com/api.php/provide/vod/",
-      "isAdult": false
-    },
-    {
       "name": "最大",
       "url": "http://zuidazy.me/api.php/provide/vod/",
+      "isAdult": false
+    },
+    {
+      "name": "爱奇艺",
+      "url": "https://iqiyizyapi.com/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -288,13 +288,13 @@
       "isAdult": false
     },
     {
-      "name": "🎬优质",
-      "url": "https://api.yzzy-api.com/inc/apijson.php",
+      "name": "🎬360",
+      "url": "https://360zy.com/api.php/provide/vod",
       "isAdult": false
     },
     {
-      "name": "🎬暴风",
-      "url": "https://bfzy2.tv/api.php/provide/vod",
+      "name": "🎬优质",
+      "url": "https://api.yzzy-api.com/inc/apijson.php",
       "isAdult": false
     },
     {
